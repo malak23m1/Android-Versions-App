@@ -30,5 +30,5 @@ This Android application showcases a historical list of 12 Android version relea
 4. Scroll through the interface and click any item to see the interactive toast feedback.
 
 ## Submission Requirements
-*   **Source Code:** Fully pushed and accessible in this repository.
-*   **Demo Video:** [Insert your Google Drive or YouTube video link here]
+* **الكود المصدري:** متوفر بالكامل داخل المجلد المضغوط المرفوع للمنصة.
+*   **Demo Video:** [https://drive.google.com/file/d/12ug8RHAYBoAOBr4hXTiwECarFYRRqpEn/view?usp=sharing]
